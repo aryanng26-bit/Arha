@@ -1,0 +1,8 @@
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="600" height="600" fill="#0A0F24"/>
+<path d="M300 120L450 480H375L330 370H270L225 480H150L300 120Z" fill="#00A8FF"/>
+<rect x="350" y="200" width="40" height="250" rx="5" fill="white"/>
+<text x="50%" y="550" text-anchor="middle" font-family="Poppins" font-size="48" fill="white" letter-spacing="4">
+ARYAN INNOVATIONS
+</text>
+</svg>
